@@ -57,6 +57,6 @@ The notebooks run in Google Colab and keep their files in a Google Drive folder 
 
 A. Kulachenko, *Manually annotated fibre segmentations of X-ray tomography images of paper*, Zenodo, 2026, [doi:10.5281/zenodo.22793534](https://doi.org/10.5281/zenodo.22793534), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The pictures here show small pieces of these scans, rescaled in brightness, with my results drawn on top.
 
-I made this as a learning project with guidance from an AI assistant (Claude), which wrote much of the code, including the U-Net and the data loading. I ran the experiments and worked through the method step by step.
+I made this as a learning project with guidance from an AI assistant (Claude). I ran the experiments and worked through the method step by step.
 
 **Bisma Hashmi**, BS Information Technology, Bahauddin Zakariya University, Multan
